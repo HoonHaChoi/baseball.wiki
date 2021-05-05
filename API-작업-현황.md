@@ -5,12 +5,12 @@
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### API 작업 현황
-- 게임목록 조회(Done)
+- (Done) 게임목록 조회
 
-- 특정 게임 조회(Done)
+- (Done) 특정 게임 조회
 
-- 특정 팀 선점(Done)
+- (Done) 특정 팀 선점
 
-- 특정 게임 현황 조회(In Progress)
+- (In Progress) 특정 게임 현황 조회
 
-- pitch 결과 조회(In Progress)
+- (In Progress) pitch 결과 조회
