@@ -1,5 +1,5 @@
-### public IP
-- 15.164.68.136
+### Base URI
+- http://15.164.68.136:8080
 
 ### API docs
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
