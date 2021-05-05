@@ -1,5 +1,6 @@
 ### Base URI
 - http://15.164.68.136:8080
+- 추후 포트번호 변경예정(8080 -> 80)
 
 ### API docs
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
