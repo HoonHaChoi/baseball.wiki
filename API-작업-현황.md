@@ -3,10 +3,16 @@
 - 추후 포트번호 변경예정(8080 -> 80)
 
 ### WS API
-- Connect: ws://15.164.68.136:8080/ws/join
-- Join: {"type":"join", "gameId":1, "teamId":2}
-- Out: {"type":"join", "gameId":1, "teamId":2}
-- Occupy: {"type":"occupy", "gameId":1, "teamId":2}
+1. Connect: ws://15.164.68.136:8080/ws/join
+2. Join
+- request: {"type":"join", "gameId":1, "teamId":2}
+- response: "join game"
+3. Out: 
+- request: {"type":"join", "gameId":1, "teamId":2}
+- response: "out game"
+4. Occupy
+- request: {"type":"occupy", "gameId":1, "teamId":2}
+- response: {"result":"fail"} or {"result":"success"}
 - Pitch: {"type":"pitch", "gameId":1, "teamId":2}
 
 
