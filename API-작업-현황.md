@@ -3,7 +3,6 @@
 - 추후 포트번호 변경예정(8080 -> 80)
 
 ### WS API
-- Base URI: ws://15.164.68.136:8080/
 - Connect: ws://15.164.68.136:8080/ws/join
 - Join: {"type":"join", "teamId":1, "gameId":2}
 - Occupy: {"type":"occupy", "teamId":1, "gameId":2}
