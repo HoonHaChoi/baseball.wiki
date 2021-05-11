@@ -7,14 +7,15 @@
 2. Join
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "join game"
-3. Out: 
+3. Out
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "out game"
 4. Occupy
 - request: {"type":"occupy", "gameId":1, "teamId":2}
 - response: {"result":"fail"} or {"result":"success"}
-- Pitch: {"type":"pitch", "gameId":1, "teamId":2}
-
+5. Pitch: 
+- request: {"type":"pitch", "gameId":1, "teamId":2}
+- response: {"result":"ball"} or {"result":"strike"} or {"result":"hit"}
 
 ### HTTP API docs
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
