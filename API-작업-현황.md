@@ -5,6 +5,7 @@
 ### WS API
 - Connect: ws://15.164.68.136:8080/ws/join
 - Join: {"type":"join", "gameId":1, "teamId":2}
+- Out: {"type":"join", "gameId":1, "teamId":2}
 - Occupy: {"type":"occupy", "gameId":1, "teamId":2}
 - Pitch: {"type":"pitch", "gameId":1, "teamId":2}
 
