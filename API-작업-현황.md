@@ -13,7 +13,7 @@
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "join game"
 3. Out: Web Socket 세션 나가기
-- request: {"type":"join", "gameId":1, "teamId":2}
+- request: {"type":"out", "gameId":1, "teamId":2}
 - response: "out game"
 4. Occupy: 특정팀 선점 요청
 - request: {"type":"occupy", "gameId":1, "teamId":2}
