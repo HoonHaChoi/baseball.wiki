@@ -21,6 +21,8 @@
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### HTTP API 작업 현황
+- (In Progress) 선수명단/스코어 상세 조회
+
 - (Done) 게임목록 조회
 
 - (Done) 특정 게임 조회
@@ -29,10 +31,10 @@
 
 - (Done) 특정 게임 현황 조회
 
-- (In Progress) pitch 결과 조회
+- (Done) pitch 결과 조회
 
 ### WS API 작업 현황
 
 - (Done) 특정 팀 선점
 
-- (In Progress) pitch 결과 조회
+- (Done) pitch 결과 조회
