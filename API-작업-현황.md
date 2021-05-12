@@ -7,17 +7,18 @@
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### WS API
-1. Connect: ws://15.164.68.136:8080/ws/join
-2. Join
+1. Connect: Web Socket 통신 연결
+- URI: ws://15.164.68.136:8080/ws/join
+2. Join: Web Socket 세션 참여
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "join game"
-3. Out
+3. Out: Web Socket 세션 나가기
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "out game"
-4. Occupy
+4. Occupy: 특정팀 선점 요청
 - request: {"type":"occupy", "gameId":1, "teamId":2}
 - response: {"result":"fail"} or {"result":"success"}
-5. Pitch: 
+5. Pitch: 투구 결과 조회 요청
 - request: {"type":"pitch", "gameId":1, "teamId":2}
 - response: {"result":"ball"} or {"result":"strike"} or {"result":"hit"}
 
