@@ -1,6 +1,10 @@
 ### Base URI
 - http://15.164.68.136:8080
+- ws://15.164.68.136:8080
 - 추후 포트번호 변경예정(8080 -> 80)
+
+### HTTP API docs
+- https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### WS API
 1. Connect: ws://15.164.68.136:8080/ws/join
@@ -16,9 +20,6 @@
 5. Pitch: 
 - request: {"type":"pitch", "gameId":1, "teamId":2}
 - response: {"result":"ball"} or {"result":"strike"} or {"result":"hit"}
-
-### HTTP API docs
-- https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### HTTP API 작업 현황
 - (In Progress) 선수명단/스코어 상세 조회
