@@ -1,14 +1,13 @@
 ### Base URI
-- http://15.164.68.136:8080
-- ws://15.164.68.136:8080
-- 추후 포트번호 변경예정(8080 -> 80)
+- http://15.164.68.136:80
+- ws://15.164.68.136:80
 
 ### HTTP API docs
 - https://documenter.getpostman.com/view/15631888/TzRNGAcT
 
 ### WS API
 1. Connect: Web Socket 통신 연결
-- URI: ws://15.164.68.136:8080/ws/join
+- URI: ws://15.164.68.136:80/ws/join
 2. Join: Web Socket 세션 참여
 - request: {"type":"join", "gameId":1, "teamId":2}
 - response: "join game"
