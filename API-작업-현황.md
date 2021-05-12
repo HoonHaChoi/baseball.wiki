@@ -18,7 +18,7 @@
 4. Occupy: 특정팀 선점 요청
 - request: {"type":"occupy", "gameId":1, "teamId":2}
 - response: {"result":"fail"} or {"result":"success"}
-5. Pitch: 투구 결과 조회 요청
+5. Pitch: pitch 결과 조회 요청
 - request: {"type":"pitch", "gameId":1, "teamId":2}
 - response: {"result":"ball"} or {"result":"strike"} or {"result":"hit"}
 
