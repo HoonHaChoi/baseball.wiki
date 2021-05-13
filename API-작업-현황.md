@@ -17,7 +17,7 @@
 4. Occupy: 특정팀 선점 요청
 - request: {"type":"occupy", "gameId":1, "teamId":2}
 - response: "fail" or "success"
-5. Occupy: 특정팀 선점해제 요청
+5. Leave: 특정팀 선점해제 요청
 - request: {"type":"leave", "gameId":1, "teamId":2}
 - response: "fail" or "success"
 6. Pitch: pitch 결과 조회 요청
