@@ -16,7 +16,7 @@
 - response: "out"
 4. Occupy: 특정팀 선점 요청
 - request: {"type":"occupy", "gameId":1, "teamId":2}
-- response: "fail" or "success"
+- response: "fail" or "success" or "wait"
 5. Leave: 특정팀 선점해제 요청
 - request: {"type":"leave", "gameId":1, "teamId":2}
 - response: "fail" or "success"
